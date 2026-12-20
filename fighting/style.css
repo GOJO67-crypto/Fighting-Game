@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #090b16;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-container {
+  width: min(960px, 96%);
+  text-align: center;
+  padding: 15px;
+}
+
+h1 {
+  color: #ff4545;
+  font-size: 36px;
+  letter-spacing: 5px;
+  text-shadow: 0 0 15px red;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.fighter-info {
+  flex: 1;
+  font-weight: bold;
+  text-align: left;
+}
+
+.enemy-info {
+  text-align: right;
+}
+
+.health {
+  height: 22px;
+  background: #333;
+  border: 2px solid white;
+  margin-top: 5px;
+  overflow: hidden;
+}
+
+.health div {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #20e060, #a5ff3c);
+  transition: width 0.2s;
+}
+
+#eHealth {
+  margin-left: auto;
+}
+
+#timer {
+  font-size: 35px;
+  font-weight: bold;
+  color: #ffdd55;
+  min-width: 55px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  background: #15182b;
+  border: 3px solid #ff4545;
+  border-radius: 8px;
+}
+
+#message {
+  margin: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffdd55;
+  min-height: 24px;
+}
+
+button {
+  background: #e52c3c;
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  font-size: 17px;
+  font-weight: bold;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff5362;
+  transform: scale(1.04);
+}
+
+.controls {
+  margin-top: 20px;
+  color: #bbb;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+@media(max-width: 600px) {
+  h1 { font-size: 25px; }
+  .controls { font-size: 12px; }
+}
