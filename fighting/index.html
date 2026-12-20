@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIGHT NIGHT - 2D Fighter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <h1>🥊 FIGHT NIGHT</h1>
+    <div class="hud">
+      <div class="fighter-info">
+        <span>PLAYER</span>
+        <div class="health"><div id="pHealth"></div></div>
+      </div>
+      <div id="timer">60</div>
+      <div class="fighter-info enemy-info">
+        <span>CPU</span>
+        <div class="health"><div id="eHealth"></div></div>
+        </div>
+    </div>
+
+    <canvas id="game" width="900" height="450"></canvas>
+
+    <div id="message">PRESS START TO FIGHT!</div>
+    <button id="startBtn">START FIGHT</button>
+
+    <div class="controls">
+      <p><b>PLAYER CONTROLS</b></p>
+      <p>A / D = Move | W = Jump | S = Block</p>
+      <p>J = Punch | K = Kick | L = Special Attack</p>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
